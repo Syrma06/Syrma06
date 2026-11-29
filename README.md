@@ -1,3 +1,5 @@
+[English](README.md) | [Español](README.es.md)
+
 # Samuel David Castro Mercado
 
 **Software Development · Python · Linux · Automation**
